@@ -15,11 +15,12 @@ Team-7-AVC-Project wiki
 Group Log
 | Person       | Start Time | Finish Time | Task                                    | Outcome                        |
 |--------------|------------|-------------|-----------------------------------------|--------------------------------|
-| MS            | 6/6        | 8/6         | Core (original version)                                   | Complete and ready for testing |
-|Lucas         | 8/6        | 8/6        | Weekly update #1                        | Weekly update #1 added to wiki        |
+| MS           | 6/6        | 8/6         | Core (V1)                               | Complete and ready for testing |
+| Lucas        | 8/6        | 8/6         | Weekly update #1                        | Weekly update #1 added to wiki |
 | MS           | 9/6        | 9/6         | Create Core Pull request for moderation | Branch pull request made       |
 | MS           | 9/6        | 11/6        | Completion                              | Complete                       |
 | MS and Lucas | 10/6       | 10/6        | Discussed Core Code                     | Encountered Error with files   |
-|Lucas         | 10/6       | 11/6        | Test Core Code and write review         | Code meets requirements. Report added to wiki        |
-| RS            | 11/6        | 11/6         | Core (PID version)                                    | Complete and ready for testing |
-|Lucas         | 11/6       | 11/6        | Merge Core Code, add AVC_server, and organise files  | Core Code merged        |
+| Lucas        | 10/6       | 11/6        | Test Core Code and write review         | Code meets requirements. Report added to wiki        |
+| RS           | 11/6       | 11/6        | Core (PID version)                      | Complete and ready for testing |
+| Lucas        | 11/6       | 11/6        | Merge Core Code, add AVC_server, and organize files  | Core Code merged        |
+| MS           | 11/6       | 11/6        | Implemented PID to Core                 | Pull request made       |
