@@ -10,4 +10,4 @@ Group Log
 | MS           | 6/6        | 8/6         | Core                                    | Complete and ready for testing |
 | MS           | 9/6        | 9/6         | Create Core Pull request for moderation | Branch pull request made       |
 | MS and Lucas | 10/6       | 10/6        | Discussed Core Code                     | Encountered Error with files   |
-| MS           | 10/6       | 11/6        | Completion                              | Mostly Complete                |
+| MS           | 9/6        | 11/6        | Completion                              | Complete                       |
