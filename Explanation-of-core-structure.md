@@ -1,4 +1,4 @@
-# Core
+# Explanation of core structure
 
 ## main.cpp
 ### Main Routine
