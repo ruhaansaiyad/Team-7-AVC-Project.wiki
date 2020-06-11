@@ -16,3 +16,4 @@ Initially, some of us had issues with setting up and running the starting code b
 * Researched PID controllers.
 * Made changes to core code to complete.
 * Started working on the completion section of the project.
+* Need to update core structure to match PID version.
