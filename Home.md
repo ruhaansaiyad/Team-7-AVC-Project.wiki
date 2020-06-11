@@ -15,7 +15,8 @@ Team-7-AVC-Project wiki
 Group Log
 | Person       | Start Time | Finish Time | Task                                    | Outcome                        |
 |--------------|------------|-------------|-----------------------------------------|--------------------------------|
-| MS           | 6/6        | 8/6         | Core                                    | Complete and ready for testing |
+| MS            | 6/6        | 8/6         | Core (original version)                                   | Complete and ready for testing |
+| RS            | 11/6        | 11/6         | Core (PID version)                                    | Complete and ready for testing |
 |Lucas         | 8/6        | 8/6        | Weekly update #1                        | Weekly update #1 added to wiki        |
 | MS           | 9/6        | 9/6         | Create Core Pull request for moderation | Branch pull request made       |
 | MS           | 9/6        | 11/6        | Completion                              | Complete                       |
