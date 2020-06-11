@@ -6,7 +6,11 @@ Team-7-AVC-Project wiki
 
 **Reviews:**
 
-[Core](https://github.com/ruhaansaiyad/Team-7-AVC-Project/wiki/Core-Review)
+[Core Review](https://github.com/ruhaansaiyad/Team-7-AVC-Project/wiki/Core-Review)
+
+**Structure of Code:**
+
+[Core Structure](https://github.com/ruhaansaiyad/Team-7-AVC-Project/wiki/Explanation-of-Core-Structure)
 
 Group Log
 | Person       | Start Time | Finish Time | Task                                    | Outcome                        |
