@@ -3,7 +3,7 @@
 The core maze is relatively simple requiring the robot to follow a white line from start to finish. The maze includes multiple images and walls but these are placed away from the line so are not hazards that needs to be accounted for.
 
 **Requirements for core code:**
-* Follow a strait white line 
+* Follow a straight white line 
 * Navigate basic twists and bends in the line
 * Reach the end of the course by following the line
 
