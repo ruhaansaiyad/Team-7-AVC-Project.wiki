@@ -4,6 +4,10 @@ Team-7-AVC-Project wiki
 
 Week 1: https://github.com/ruhaansaiyad/Team-7-AVC-Project/wiki/Weekly-Update-%231
 
+**Reviews:**
+
+Core: https://github.com/ruhaansaiyad/Team-7-AVC-Project/wiki/Core-Review
+
 Group Log
 | Person       | Start Time | Finish Time | Task                                    | Outcome                        |
 |--------------|------------|-------------|-----------------------------------------|--------------------------------|
