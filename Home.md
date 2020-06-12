@@ -10,7 +10,7 @@ Team-7-AVC-Project wiki
 
 **Structure of Code:**
 
-[Core Structure](https://github.com/ruhaansaiyad/Team-7-AVC-Project/wiki/Explanation-of-Core-Structure)
+[Core Structure](https://github.com/ruhaansaiyad/Team-7-AVC-Project/wiki/Explanation-of-Core-Structure)\
 [Completion Structure](https://github.com/ruhaansaiyad/Team-7-AVC-Project/wiki/Explanation-of-Completion-Structure)
 
 Group Log
