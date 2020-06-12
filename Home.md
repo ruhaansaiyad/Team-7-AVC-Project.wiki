@@ -18,9 +18,12 @@ Group Log
 | MS           | 6/6        | 8/6         | Core (V1)                               | Complete and ready for testing |
 | Lucas        | 8/6        | 8/6         | Weekly update #1                        | Weekly update #1 added to wiki |
 | MS           | 9/6        | 9/6         | Create Core Pull request for moderation | Branch pull request made       |
-| MS           | 9/6        | 11/6        | Completion                              | Complete                       |
-| MS and Lucas | 10/6       | 10/6        | Discussed Core Code                     | Encountered Error with files   |
+| MS, Lucas    | 10/6       | 10/6        | Discussed Core Code                     | Encountered Error with files   |
 | Lucas        | 10/6       | 11/6        | Test Core Code and write review         | Code meets requirements. Report added to wiki        |
 | RS           | 11/6       | 11/6        | Core (PID version)                      | Complete and ready for testing |
-| Lucas        | 11/6       | 11/6        | Merge Core Code, add AVC_server, and organize files  | Core Code merged        |
-| MS           | 11/6       | 11/6        | Implemented PID to Core                 | Pull request made       |
+| Lucas        | 11/6       | 11/6        | Merge Core Code                         | Core Code merged               |
+| Lucas        | 11/6       | 11/6        | Add AVC_server and organize files       | Files Organised                |
+| MS           | 11/6       | 11/6        | Implemented PID to Core                 | Pull request made              |
+| RS           | 12/6       | 12/6        | Test New Core                           | Core Code Merged               |
+| All          | 12/6       | 12/6        | Core to Completion Discussion           | An idea of completion was made |
+| MS           | 12/6       | 12/6        | Write Completion                        | Completion Complete            |
