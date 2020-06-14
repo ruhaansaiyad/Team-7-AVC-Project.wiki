@@ -29,3 +29,4 @@ Group Log
 | All          | 12/6       | 12/6        | Core to Completion Discussion           | An idea of completion was made |
 | MS           | 12/6       | 12/6        | Write Completion                        | Completion Complete            |
 | Lucas        | 13/6       | ---         | Test Completion                         | In progress                    |
+| MS           | 13/6       |             | Write Challenge                         |                                |
