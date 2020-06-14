@@ -20,10 +20,10 @@ The robot is initialized and a forever loop is created. In that loop, a picture 
 It takes the direction of the exit and adjusts the robot so that it will face that exit by chipping it to the left and right. If there is no exit, then a Uturn is done.
 
 #### getError method
-Uses the PID algorithm to calculate the error of the robot from the center of the line. 
+Uses the PID algorithm to calculate the error of the robot from the center of the line. A self correcting feedback loop essentially that constantly takes in the position of the line from the camera image and corrects the heading if necessary.
 
 #### move method
-Uses the error from the getError method to adjust the robot so that the center of the line is aligned with the center of the robot. 
+Uses the error data from the getError method to adjust the robot so that the center of the line is aligned with the center of the robot. 
 
 ## robot.hpp
 File with the functions used to connect to the server and process the images. 
