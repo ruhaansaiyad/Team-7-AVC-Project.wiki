@@ -12,6 +12,12 @@ The core scenario maze for example is relatively simple, all the robot has to do
 
 The core code in its current state is able to follow the line to a fairly accurate degree. The robot travels fast when the line is straight and slows down to navigate corners, much like how an actual car would. The robot is able to navigate corners effectively and slows down appropriately. In 100% of our tests, the robot was able to navigate the course and reach the end successfully. Attempts at altering the maze file while keeping the maze complexity to the same level showed that the robot was still able to effectively navigate these varying maze layouts.
 
+**Video of the code running:**
+![](https://i.imgur.com/kmJL6LN.gif)
+
+**Path of the robot:**
+![](https://i.imgur.com/MuRvyT9.png)
+
 **What the code can do:**
 * Automatically adjust speed for different sections of the line, such as curves and straights.
 * Slow down and effectively navigate twists and bends in the line
