@@ -1,6 +1,6 @@
-# Review of challenge code
+# Review of completion code
 
-The challenge scenario maze is more complex than the core scenario maze in multiple ways. The challenge maze has sharp 90° turns rather than smooth turns and includes multiple intersections some of which lead to dead ends. Therefore, there must be some system in place to deal with branching paths and dead ends that will guide the robot to the end of maze. The completion maze does not include any obstacles that are within the cameras view so will not need to be accounted for.
+The Completion scenario maze is more complex than the core scenario maze in multiple ways. The completion maze has sharp 90° turns rather than smooth turns and includes multiple intersections some of which lead to dead ends. Therefore, there must be some system in place to deal with branching paths and dead ends that will guide the robot to the end of maze. The completion maze does not include any obstacles that are within the cameras view so will not need to be accounted for.
 
 **Requirements for completion code:**
 * Follow a straight white line 
