@@ -33,3 +33,4 @@ Group Log
 | Lucas        | 13/6       | 15/6        | Test Completion                         | Finished testing completion    |
 | MS           | 13/6       | 15/6        | Write Challenge                         | Challenge Complete             |
 | Lucas        | 16/6       | 16/6        | Write Completion test report            | Report Finished                |
+| Lucas        | 16/6       | 16/6        | Weekly update #2                        | Weekly update #2 added to wiki |
