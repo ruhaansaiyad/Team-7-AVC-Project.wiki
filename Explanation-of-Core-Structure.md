@@ -1,4 +1,7 @@
 # Explanation of Core Structure
+
+Core is 
+
 ## ImageProcessing.hpp
 ### Image Processing Class file
 Gets an image and processes it to find the line. It looks at the center row of the image and checks for any white pixels and returns an array of binary representing whether a pixel is white or not white. 
