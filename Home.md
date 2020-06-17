@@ -14,7 +14,7 @@ Team-7-AVC-Project wiki
 
 [Core Structure](https://github.com/ruhaansaiyad/Team-7-AVC-Project/wiki/Explanation-of-Core-Structure)\
 [Completion Structure](https://github.com/ruhaansaiyad/Team-7-AVC-Project/wiki/Explanation-of-Completion-Structure)\
-[Challenge Structure](https://github.com/ruhaansaiyad/Team-7-AVC-Project/wiki/Challenge-Structure)
+[Challenge Structure](https://github.com/ruhaansaiyad/Team-7-AVC-Project/wiki/Explanation-of-Challenge-Structure)
 
 Group Log
 | Person       | Start Time | Finish Time | Task                                    | Outcome                        |
@@ -35,3 +35,4 @@ Group Log
 | MS           | 13/6       | 15/6        | Write Challenge                         | Challenge Complete             |
 | Lucas        | 16/6       | 16/6        | Write Completion test report            | Report Finished                |
 | Lucas        | 16/6       | 16/6        | Weekly update #2                        | Weekly update #2 added to wiki |
+| MS           | 17/6       | 17/6        | Code Documentation                      | Documentation added to wiki    |
