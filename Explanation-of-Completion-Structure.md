@@ -1,7 +1,7 @@
 # Explanation of Completion Structure
 
 ## ImageProcessing.hpp
-### ImageProcessing Class - Where all the image analysis is preformed.
+### ImageProcessing Class - Where all the image analysis is performed.
 #### getCenterRow method
 It looks at the center row of the image and checks for any white pixels and returns an array of binary representing whether a pixel is white or not white. Imagine if every pixel were replaced with number '1' for white or '0' for not white. A straight line directly in front of the camera would for example return a grid of zeroes except for the ones straight down the middle. 
 #### getExit method
