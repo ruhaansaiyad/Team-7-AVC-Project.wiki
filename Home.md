@@ -13,7 +13,8 @@ Team-7-AVC-Project wiki
 **Structure of Code:**
 
 [Core Structure](https://github.com/ruhaansaiyad/Team-7-AVC-Project/wiki/Explanation-of-Core-Structure)\
-[Completion Structure](https://github.com/ruhaansaiyad/Team-7-AVC-Project/wiki/Explanation-of-Completion-Structure)
+[Completion Structure](https://github.com/ruhaansaiyad/Team-7-AVC-Project/wiki/Explanation-of-Completion-Structure)\
+[Challenge Structure](https://github.com/ruhaansaiyad/Team-7-AVC-Project/wiki/Challenge-Structure)
 
 Group Log
 | Person       | Start Time | Finish Time | Task                                    | Outcome                        |
