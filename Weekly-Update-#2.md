@@ -9,6 +9,12 @@ This week we have:
 * Completed the first version of completion.
 * Started testing completion.
 * Started work on challenge.
+
+## 18/06
+
+* Challenge completed
+* Testing completed, works as expected.
 * Created install guide.
+* Re-testing code and making sure core, completion and challenge work as expected.
 
 Overall a very productive week with contributions from all members. The project timeline is being followed closely and we are on track to finish all tasks by their respective due dates.
