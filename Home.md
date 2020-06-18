@@ -41,3 +41,4 @@ Group Log
 | MS           | 17/6       | 17/6        | Code Documentation                      | Documentation added to wiki    |
 | MS           | 18/6       | 18/6        | Installation and Wiki Documentation     | Documentation added            |
 | Lucas        | 18/6       | 18/6        | Write Challenge test report             | Report Finished                |
+| MS, Lucas    | 18/6       | 18/6        | Resolve Github commit conflict          | Conflict resolved              |
