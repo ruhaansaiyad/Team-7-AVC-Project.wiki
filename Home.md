@@ -8,7 +8,8 @@ Team-7-AVC-Project wiki
 **Reviews:**
 
 [Core Review](https://github.com/ruhaansaiyad/Team-7-AVC-Project/wiki/Core-Review)\
-[Completion Review](https://github.com/ruhaansaiyad/Team-7-AVC-Project/wiki/Completion-Review)
+[Completion Review](https://github.com/ruhaansaiyad/Team-7-AVC-Project/wiki/Completion-Review)\
+[Challenge Review](https://github.com/ruhaansaiyad/Team-7-AVC-Project/wiki/Challenge-Review)
 
 **Structure of Code:**
 
