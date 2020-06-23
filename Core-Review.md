@@ -1,6 +1,5 @@
 # Review of core code
 
-**Preface**
 The concept of a fully autonomous vehicle has always been up in the air of the engineering field. Today, while we have yet to cross the gap completely, we are still remarkably close. This assignment (while originally involving a physical vehicle) is a rough digital recreation of the technology behind that idea. In it, we must code a digital representation of a vehicle robot such that it can navigate itself from the start to the end of the maze before it.
 
 The core scenario maze for example is relatively simple, all the robot has to do is follow a white line from start to finish. The field includes multiple images and walls as additional obstacles, but these are more for if the robot deviates rather than actual obstructions at this point.
