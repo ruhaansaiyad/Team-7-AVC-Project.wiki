@@ -1,6 +1,6 @@
 # Explanation of Core Structure
 
-Core is 
+Core is the scenario whereby the robot is tasked with following a white line. This line contains both straights and curves, and the robot must successfully navigate itself along this line, without losing track of it, all the way to the end. At this stage, no real obstructions are present in the path of the robot unless it were to fully leave the line.
 
 ## ImageProcessing.hpp
 ### Image Processing Class file
