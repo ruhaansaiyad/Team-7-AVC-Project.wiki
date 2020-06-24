@@ -5,7 +5,7 @@
 #### getCenterRow method
 It looks at the center row of the image and checks for any white pixels and returns an array of binary representing whether a pixel is white or not white. Imagine if every pixel were replaced with number '1' for white or '0' for not white. A straight line directly in front of the camera would for example return a grid of zeroes except for the ones straight down the middle. 
 #### getExit method
-Looks at the outer edge of the image and checks for if the line splits into more than 1 path. Ordinarily, only one edge should have any white pixels in it. If another edge registers white pixels, then that means that there is more than one line to follow at that juncture. I accordance with standard maze navigating, the robot will always try the left-most path first until it achieves a valid route to the end.
+Looks at the outer edge of the image and checks for if the line splits into more than 1 path. Ordinarily, only one edge should have any white pixels in it. If another edge registers white pixels, then that means that there is more than one line to follow at that juncture. In accordance with standard maze navigating, the robot will always try the left-most path first until it achieves a valid route to the end.
 
 ## robot.cpp
 ### Robot Class File and Main Routine
